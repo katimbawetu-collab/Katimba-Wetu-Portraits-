@@ -7,10 +7,10 @@ Files:
 BEFORE PUBLISHING:
 1. Open index.html in a browser to preview it.
 2. Edit index.html and replace:
-   [ADD YOUR BUSINESS NUMBER]
-   [ADD YOUR BUSINESS EMAIL, IF AVAILABLE]
-   [ADD YOUR FACEBOOK PAGE LINK]
-   [ADD YOUR INSTAGRAM HANDLE]
+   [ADD YOUR BUSINESS NUMBER]+264858201030
+   [ADD YOUR BUSINESS EMAIL, IF AVAILABLE]katimbawetu@gmail.com
+   [ADD YOUR FACEBOOK PAGE LINK]Katimba Wetu Portraits
+   [ADD YOUR INSTAGRAM HANDLE]@katimbawetu2026
 3. Check that you have permission to display each portrait publicly.
 4. Upload the complete folder (keep the images folder alongside index.html) to a web host.
 
